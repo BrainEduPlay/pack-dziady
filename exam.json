@@ -1,0 +1,140 @@
+{
+  "title": "Dziady \u2014 Mickiewicz",
+  "tasks": [
+    {
+      "id": "dziady-ogolne",
+      "title": "Pytania og\u00f3lne (bez tekstu \u017ar\u00f3d\u0142owego)",
+      "passages": [],
+      "questions": [
+        {
+          "id": "dz-o1",
+          "standalone": true,
+          "question": "Wymie\u0144 dwie cechy bohatera romantycznego widoczne w postaci Konrada z Dziad\u00f3w cz.\u00a0III.",
+          "maxPoints": 1,
+          "modelAnswer": "Np.: (1) indywidualizm \u2014 Konrad czuje si\u0119 wybrany, wybitniejszy od innych; (2) buntowniczo\u015b\u0107 \u2014 rzuca wyzwanie Bogu; (3) emocjonalno\u015b\u0107 \u2014 kieruje si\u0119 uczuciem, nie rozumem; (4) samotno\u015b\u0107 \u2014 niezrozumiany przez otoczenie; (5) cierpienie za nar\u00f3d.",
+          "criteria": [
+            "1 pkt \u2014 podanie dw\u00f3ch trafnych cech z odniesieniem do Konrada",
+            "0 pkt \u2014 jedna cecha lub odpowied\u017a b\u0142\u0119dna"
+          ],
+          "lexiconRefs": ["romantyzm", "indywidualizm"]
+        },
+        {
+          "id": "dz-o2",
+          "standalone": true,
+          "question": "Czym r\u00f3\u017cni si\u0119 prometeizm od mesjanizmu w kontek\u015bcie Dziad\u00f3w? Podaj po jednym przyk\u0142adzie z dramatu.",
+          "maxPoints": 2,
+          "modelAnswer": "Prometeizm to postawa jednostki buntuj\u0105cej si\u0119 przeciw si\u0142om wy\u017cszym w imi\u0119 ludzko\u015bci. Przyk\u0142ad: Konrad w Wielkiej Improwizacji \u017c\u0105da od Boga \u201erz\u0105du dusz\u201d.\n\nMesjanizm to wiara, \u017ce cierpienie narodu ma sens zbawczy \u2014 nar\u00f3d cierpi za innych. Przyk\u0142ad: Widzenie ks.\u00a0Piotra, w kt\u00f3rym Polska jest por\u00f3wnana do Chrystusa \u2014 cierpi, umiera, ale zmartwychwstanie.",
+          "criteria": [
+            "2 pkt \u2014 poprawne rozr\u00f3\u017cnienie obu poj\u0119\u0107 ORAZ trafne przyk\u0142ady z Dziad\u00f3w",
+            "1 pkt \u2014 poprawne rozr\u00f3\u017cnienie BEZ przyk\u0142ad\u00f3w LUB tylko jedno poj\u0119cie z przyk\u0142adem",
+            "0 pkt \u2014 odpowied\u017a b\u0142\u0119dna lub brak"
+          ],
+          "lexiconRefs": ["prometeizm", "mesjanizm"]
+        },
+        {
+          "id": "dz-o3",
+          "standalone": true,
+          "question": "Jak\u0105 funkcj\u0119 pe\u0142ni obrz\u0119d Dziad\u00f3w (cz.\u00a0II) w strukturze ca\u0142ego dramatu?",
+          "maxPoints": 1,
+          "modelAnswer": "Obrz\u0119d ustanawia \u015bwiat, w kt\u00f3rym granica mi\u0119dzy \u017cywymi a umar\u0142ymi jest przepuszczalna. Ka\u017cdy duch ilustruje moraln\u0105 lekcj\u0119 (dzieci \u2014 brak cierpienia, z\u0142y pan \u2014 kara, dziewczyna \u2014 unikanie mi\u0142o\u015bci), buduj\u0105c system etyczny dzie\u0142a.",
+          "criteria": [
+            "1 pkt \u2014 trafne okre\u015blenie funkcji obrz\u0119du w kontek\u015bcie ca\u0142ego dramatu",
+            "0 pkt \u2014 odpowied\u017a b\u0142\u0119dna lub brak"
+          ],
+          "lexiconRefs": ["rytual", "guslarz", "zaswiaty"]
+        },
+        {
+          "id": "dz-o4",
+          "standalone": true,
+          "question": "Wyja\u015bnij, na czym polega transformacja Gustawa w Konrada. Co symbolizuje ta przemiana?",
+          "maxPoints": 2,
+          "modelAnswer": "Gustaw (cz.\u00a0IV) to romantyk nieszcz\u0119\u015bliwy w mi\u0142o\u015bci \u2014 cierpi z powod\u00f3w osobistych. Konrad (cz.\u00a0III) to romantyk walcz\u0105cy za nar\u00f3d \u2014 cierpienie indywidualne zostaje przekszta\u0142cone w walk\u0119 o wolno\u015b\u0107 zbiorow\u0105. Przemiana symbolizuje kluczow\u0105 ide\u0119 romantyzmu: cierpienie osobiste ma sens, gdy s\u0142u\u017cy wsp\u00f3lnocie.",
+          "criteria": [
+            "2 pkt \u2014 poprawne opisanie obu postaci ORAZ symbolicznego znaczenia przemiany",
+            "1 pkt \u2014 poprawne opisanie przemiany BEZ symboliki",
+            "0 pkt \u2014 odpowied\u017a b\u0142\u0119dna lub brak"
+          ],
+          "lexiconRefs": ["transformacja", "cierpienie", "romantyzm"]
+        }
+      ]
+    },
+    {
+      "id": "dziady-zad1",
+      "title": "Zadanie 1 \u2014 Fragment Wielkiej Improwizacji",
+      "passages": [
+        "Adam Mickiewicz, *Dziady*, cz\u0119\u015b\u0107 III \u2014 **Wielka Improwizacja** (fragmenty)\n\nSamotno\u015b\u0107 \u2014 c\u00f3\u017c po ludziach, czym \u015bpiewak dla ludzi?\nGdzie cz\u0142owiek, co z mej pie\u015bni ca\u0142\u0105 my\u015bl wys\u0142ucha,\nObejmie okiem wszystkie promienie jej ducha?\nNikt\u2026 Nawet Ty, Bo\u017ce \u2014 Natury Bo\u017ce \u2014\nNie znasz me my\u015bli \u2014 bo Ty znasz je wszystkie,\nBo w ka\u017cdej my\u015bli ja Ciebie pochwycam \u2014\nJa czuj\u0119 nie\u015bmiertelno\u015b\u0107, nie\u015bmiertelno\u015b\u0107 tworz\u0119,\nC\u00f3\u017c Ty wi\u0119kszego m\u00f3g\u0142e\u015b zrobi\u0107 \u2014 Bo\u017ce?\n\n[\u2026]\n\nJa i ojczyzna to jedno.\nNazywam si\u0119 Milijon \u2014 bo za miliony\nKocham i cierpi\u0119 katusze.\nPatrz\u0119 na ojczyzn\u0119 biedn\u0105,\nJak syn na ojca wplecionego w ko\u0142o;\nCzuj\u0119 ca\u0142ego cierpienia narodu,\nJak matka czuje w \u0142onie b\u00f3le swego p\u0142odu.\n\n[\u2026]\n\nDaj mi rz\u0105d dusz! \u2014"
+      ],
+      "questions": [
+        {
+          "id": "dz-1.1",
+          "question": "Wska\u017c dwa \u015brodki stylistyczne u\u017cyte w przytoczonym fragmencie Wielkiej Improwizacji i wyja\u015bnij ich funkcj\u0119.",
+          "maxPoints": 2,
+          "modelAnswer": "Np.: (1) Apostrofa \u2014 Konrad zwraca si\u0119 bezpo\u015brednio do Boga (\u201eC\u00f3\u017c Ty wi\u0119kszego m\u00f3g\u0142e\u015b zrobi\u0107 \u2014 Bo\u017ce?\u201d), co buduje dramatyzm i pokazuje pych\u0119 bohatera. (2) Por\u00f3wnanie \u2014 \u201eJak syn na ojca wplecionego w ko\u0142o\u201d / \u201eJak matka czuje w \u0142onie b\u00f3le swego p\u0142odu\u201d \u2014 intensywno\u015b\u0107 cierpienia za nar\u00f3d przez odwo\u0142anie do wi\u0119zi rodzinnych. (3) Hiperbola \u2014 \u201eNazywam si\u0119 Milijon\u201d \u2014 wyolbrzymienie podkre\u015blaj\u0105ce identyfikacj\u0119 z ca\u0142ym narodem.",
+          "criteria": [
+            "2 pkt \u2014 wskazanie i wyja\u015bnienie funkcji dw\u00f3ch \u015brodk\u00f3w stylistycznych",
+            "1 pkt \u2014 poprawne wskazanie jednego \u015brodka z wyja\u015bnieniem",
+            "0 pkt \u2014 odpowied\u017a b\u0142\u0119dna lub brak"
+          ],
+          "lexiconRefs": ["wielka-improwizacja", "prometeizm"]
+        },
+        {
+          "id": "dz-1.2",
+          "question": "Wyja\u015bnij, co oznacza zdanie \u201eNazywam si\u0119 Milijon \u2014 bo za miliony kocham i cierpi\u0119 katusze\u201d w kontek\u015bcie przemiany Gustawa w Konrada.",
+          "maxPoints": 2,
+          "modelAnswer": "Konrad uto\u017csamia si\u0119 z ca\u0142ym cierpi\u0105cym narodem \u2014 jego to\u017csamo\u015b\u0107 przestaje by\u0107 indywidualna, staje si\u0119 zbiorowa. To moment, w kt\u00f3rym przemiana Gustawa (cierpienie osobiste, z mi\u0142o\u015bci) w Konrada (cierpienie za miliony) jest wyra\u017cona wprost. \u201eMilijon\u201d to nie liczba \u2014 to deklaracja: moje \u201eja\u201d jest narodem.",
+          "criteria": [
+            "2 pkt \u2014 wyja\u015bnienie sensu zdania ORAZ powi\u0105zanie z transformacj\u0105 Gustaw\u2192Konrad",
+            "1 pkt \u2014 wyja\u015bnienie sensu BEZ powi\u0105zania z przemian\u0105",
+            "0 pkt \u2014 odpowied\u017a b\u0142\u0119dna lub brak"
+          ],
+          "lexiconRefs": ["transformacja", "cierpienie", "prometeizm"]
+        },
+        {
+          "id": "dz-1.3",
+          "question": "Dlaczego Konrad przegrywa sw\u00f3j \u201epojedynek\u201d z Bogiem? Odpowiedz na podstawie fragmentu oraz znajomo\u015bci ca\u0142ej sceny.",
+          "maxPoints": 2,
+          "modelAnswer": "Konrad przegrywa, poniewa\u017c popada w pych\u0119 (hybris) \u2014 \u017c\u0105da boskiej w\u0142adzy nad duszami, stawiaj\u0105c si\u0119 ponad Bogiem. Jego bunt zaczyna si\u0119 od mi\u0142o\u015bci do ludzi, ale ko\u0144czy na \u017c\u0105daniu mocy dla siebie. W ostatniej chwili zamiast s\u0142owa \u201eBogiem\u201d wypowiada \u201ecarem\u201d \u2014 szatan podsun\u0105\u0142 mu s\u0142owo, co dowodzi, \u017ce Konrad utraci\u0142 kontrol\u0119 nad w\u0142asnym buntem.",
+          "criteria": [
+            "2 pkt \u2014 wyja\u015bnienie przyczyny kl\u0119ski (pycha/hybris) ORAZ odwo\u0142anie do przebiegu sceny",
+            "1 pkt \u2014 poprawna przyczyna BEZ odwo\u0142ania do sceny",
+            "0 pkt \u2014 odpowied\u017a b\u0142\u0119dna lub brak"
+          ],
+          "lexiconRefs": ["prometeizm", "bunt", "wielka-improwizacja"]
+        }
+      ]
+    },
+    {
+      "id": "dziady-zad2",
+      "title": "Zadanie 2 \u2014 Fragment Widzenia ksi\u0119dza Piotra",
+      "passages": [
+        "Adam Mickiewicz, *Dziady*, cz\u0119\u015b\u0107 III \u2014 **Widzenie ksi\u0119dza Piotra** (fragmenty)\n\nPatrz! \u2014 ha! To dzieci\u0119 \u2014 To nar\u00f3d.\nHerod go szuka\u0142 w\u015br\u00f3d wielu,\nChc\u0105c jednego zabi\u0107 niewinnego.\nWszystkie inne narody kl\u0119cz\u0105 przed moc\u0105,\nTen jeden nie kl\u0119ka \u2014 jest najpierwszy z braci \u2014\nI wezm\u0105 go \u2014 i nios\u0105 na krzy\u017c.\n\n[\u2026]\n\nA imi\u0119 jego b\u0119dzie czterdzie\u015bci i cztery.\n\n[\u2026]\n\nWidz\u0119 nad narodem jednym\nAnio\u0142a twarzy jasnej jako s\u0142o\u0144ce;\nOtwarte oczy \u2014 szaty bia\u0142e jak \u015bnieg.\nW jednej r\u0119ce trzyma miecz,\nA drug\u0105 r\u0119k\u0105 wskazuje na Wsch\u00f3d."
+      ],
+      "questions": [
+        {
+          "id": "dz-2.1",
+          "question": "Wyja\u015bnij, na czym polega analogia mi\u0119dzy losem \u201edzieci\u0119cia\u201d a losem Polski w przytoczonym fragmencie.",
+          "maxPoints": 2,
+          "modelAnswer": "Dzieci\u0119 symbolizuje Polsk\u0119 \u2014 nar\u00f3d, kt\u00f3ry jest niewinny i bezbronny. Analogia do Chrystusa: jak Herod szuka\u0142 Jezusa w\u015br\u00f3d dzieci (rze\u017a niewini\u0105tek), tak zaborcy szukali Polski w\u015br\u00f3d narod\u00f3w. \u201eNie kl\u0119ka\u201d = Polska nie poddaje si\u0119. \u201eNios\u0105 na krzy\u017c\u201d = rozbiory i cierpienie narodu. Ca\u0142a wizja buduje mesjanistyczn\u0105 tez\u0119: Polska jest Chrystusem narod\u00f3w \u2014 cierpi niewinnie, ale zmartwychwstanie.",
+          "criteria": [
+            "2 pkt \u2014 wyja\u015bnienie analogii dzieci\u0119=Polska ORAZ odniesienie do mesjanizmu (cierpienie \u2192 zmartwychwstanie)",
+            "1 pkt \u2014 wyja\u015bnienie analogii BEZ odniesienia do mesjanizmu",
+            "0 pkt \u2014 odpowied\u017a b\u0142\u0119dna lub brak"
+          ],
+          "lexiconRefs": ["mesjanizm", "cierpienie", "polska"]
+        },
+        {
+          "id": "dz-2.2",
+          "question": "Por\u00f3wnaj postawy Konrada (Wielka Improwizacja) i ksi\u0119dza Piotra (Widzenie) wobec cierpienia narodu. Dlaczego to ks.\u00a0Piotr, a nie Konrad, otrzymuje wizj\u0119 zbawcz\u0105?",
+          "maxPoints": 2,
+          "modelAnswer": "Konrad dzia\u0142a z pychy \u2014 \u017c\u0105da w\u0142adzy, stawia siebie ponad Bogiem. Ks.\u00a0Piotr dzia\u0142a z pokory \u2014 modli si\u0119, prosi, jest pokorny wobec Boga. Mickiewicz pokazuje, \u017ce objawienie nie trafia do pysznego geniusza, lecz do skromnego s\u0142ugi Bo\u017cego. To romantyczna lekcja: prawdziwa si\u0142a nie le\u017cy w buncie, ale w pokorze i wierze.",
+          "criteria": [
+            "2 pkt \u2014 trafne por\u00f3wnanie obu postaw ORAZ wyja\u015bnienie, dlaczego to ks.\u00a0Piotr otrzymuje wizj\u0119",
+            "1 pkt \u2014 por\u00f3wnanie postaw BEZ wyja\u015bnienia LUB wyja\u015bnienie BEZ por\u00f3wnania",
+            "0 pkt \u2014 odpowied\u017a b\u0142\u0119dna lub brak"
+          ],
+          "lexiconRefs": ["prometeizm", "mesjanizm", "bunt"]
+        }
+      ]
+    }
+  ]
+}

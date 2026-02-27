@@ -1,0 +1,693 @@
+{
+  "lexicon": [
+    {
+      "id": "romantyzm",
+      "term": "romantyzm",
+      "forms": [
+        "romantyzm",
+        "romantyzmu",
+        "romantyzmem",
+        "romantyczna",
+        "romantyczny",
+        "romantycznego"
+      ],
+      "definition": "Nie martwa epoka - żywy sposób myślenia: uczucie > rozum, jednostka > tłum, autentyczność > konformizm. Każdy nastolatek buntujący się przeciw rodzicom jest trochę romantykiem.",
+      "example": "Billie Eilish śpiewająca o depresji to romantyzm w wersji Gen-Z."
+    },
+    {
+      "id": "bunt",
+      "term": "bunt",
+      "forms": [
+        "bunt",
+        "buntu",
+        "buntem",
+        "buntować",
+        "zbuntowany",
+        "buntownik"
+      ],
+      "definition": "Rdzeń romantyzmu - odmowa akceptacji zastanego porządku. Od Prometeusza przez Konrada po Tyler'a Durdena - bohater mówi NIE.",
+      "example": "Banksy malujący na murach to romantyczny buntownik używający sprayu zamiast pióra."
+    },
+    {
+      "id": "prometeizm",
+      "term": "prometeizm",
+      "forms": [
+        "prometeizm",
+        "prometeizmu",
+        "prometeizmem",
+        "prometejski"
+      ],
+      "definition": "Postawa tytana kradnącego ogień bogom dla ludzi. Jednostka wybitna rzuca wyzwanie potęgom - i płaci za to cierpieniem.",
+      "example": "Neo w Matrixie - budzi ludzkość ze snu, nawet wiedząc że to zniszczy jego normalne życie."
+    },
+    {
+      "id": "mesjanizm",
+      "term": "mesjanizm",
+      "forms": [
+        "mesjanizm",
+        "mesjanizmu",
+        "mesjanizmem",
+        "mesjańska",
+        "mesjański",
+        "mesjasz"
+      ],
+      "definition": "Wiara że cierpienie ma sens - naród/jednostka cierpi ZA innych. Polska jako Chrystus narodów zmartwychwstanie i zbawi Europę.",
+      "example": "Jan Paweł II w 1979 - romantyczne proroctwo spełnione na oczach milionów."
+    },
+    {
+      "id": "dusza",
+      "term": "dusza",
+      "forms": [
+        "dusza",
+        "duszy",
+        "duszę",
+        "dusze",
+        "duchowy",
+        "duchowa"
+      ],
+      "definition": "To co odróżnia człowieka od maszyny (ale czy na pewno?). Romantycy wierzyli w nieśmiertelność duszy - a co z AI?",
+      "example": "Czy ChatGPT ma duszę? Dziady zadają to samo pytanie o duchy zmarłych."
+    },
+    {
+      "id": "cierpienie",
+      "term": "cierpienie",
+      "forms": [
+        "cierpienie",
+        "cierpienia",
+        "cierpieniem",
+        "cierpieć",
+        "cierpiący",
+        "ból"
+      ],
+      "definition": "Nie bug, a feature romantyzmu. Cierpienie uszlachetnia, oczyszcza, daje wgląd w prawdę niedostępną szczęśliwym.",
+      "example": "Dark Souls: 'Prepare to Die' - cierpienie gracza jako droga do mistrzostwa."
+    },
+    {
+      "id": "natura",
+      "term": "natura",
+      "forms": [
+        "natura",
+        "natury",
+        "naturą",
+        "naturalny",
+        "przyroda"
+      ],
+      "definition": "Dla romantyków - żywa siła, zwierciadło duszy, ucieczka od zepsutej cywilizacji. Las > miasto.",
+      "example": "Czarnobyl - natura odzyskująca opuszczone miasto to gotycka poezja w realu."
+    },
+    {
+      "id": "zaświaty",
+      "term": "zaświaty",
+      "forms": [
+        "zaświaty",
+        "zaświatów",
+        "zaświatami",
+        "duchy",
+        "duch",
+        "duchów"
+      ],
+      "definition": "Świat równoległy przenikający naszą rzeczywistość. Romantycy wierzyli że granica jest cienka - wystarczy odpowiedni rytuał.",
+      "example": "Upside Down w Stranger Things = współczesne Dziady - portal do świata cieni."
+    },
+    {
+      "id": "wielka-improwizacja",
+      "term": "Wielka Improwizacja",
+      "forms": [
+        "Wielka Improwizacja",
+        "Wielkiej Improwizacji",
+        "Wielką Improwizację",
+        "improwizacja"
+      ],
+      "definition": "Szczyt romantycznej hybris - poeta rzuca wyzwanie Bogu, żądając władzy nad duszami ludzkości. Freestyle rap z Absolutem.",
+      "example": "Kanye twierdzi że jest geniuszem - to Wielka Improwizacja hip-hopu."
+    },
+    {
+      "id": "transformacja",
+      "term": "transformacja",
+      "forms": [
+        "transformacja",
+        "transformacji",
+        "przemiana",
+        "przemiany",
+        "metamorfoza"
+      ],
+      "definition": "Gustaw→Konrad: romantyk nieszczęśliwy w miłości staje się bojownikiem o sprawę. Cierpienie osobiste sublimowane w walkę o innych.",
+      "example": "Tyler Durden = przemiana szarego pracownika w anarchistycznego wizjonera."
+    },
+    {
+      "id": "wolnosc",
+      "term": "wolność",
+      "forms": [
+        "wolność",
+        "wolności",
+        "wolnością",
+        "wolny",
+        "wyzwolenie"
+      ],
+      "definition": "Najwyższa wartość romantyzmu - ale nie tylko polityczna. Wolność ducha, artysty, od konwencji społecznych.",
+      "example": "'Free your mind' z Matrixa = romantyczne wezwanie do wewnętrznego wyzwolenia."
+    },
+    {
+      "id": "guslarz",
+      "term": "Guślarz",
+      "forms": [
+        "Guślarz",
+        "Guślarza",
+        "Guślarzem",
+        "guślarz",
+        "medium",
+        "szaman"
+      ],
+      "definition": "Pośrednik między światami - prowadzi rytuał, przyzywa duchy, interpretuje ich przesłania. Terapeuta grupowy anno 1823.",
+      "example": "Prompt engineer = współczesny Guślarz - pośrednik między człowiekiem a AI."
+    },
+    {
+      "id": "pakt",
+      "term": "pakt",
+      "forms": [
+        "pakt",
+        "paktu",
+        "paktem",
+        "umowa",
+        "układ"
+      ],
+      "definition": "Romantyk zawiera układ z siłami wyższymi - diabłem, Bogiem, losem. Zyskuje moc, płaci duszą lub cierpieniem.",
+      "example": "Faust sprzedaje duszę za wiedzę. Konrad żąda władzy - i prawie ją dostaje."
+    },
+    {
+      "id": "absurd",
+      "term": "absurd",
+      "forms": [
+        "absurd",
+        "absurdu",
+        "absurdem",
+        "absurdalne",
+        "absurdalny"
+      ],
+      "definition": "Świat nie ma sensu - i co z tego? Camus: buntuj się mimo to. Romantycy: walcz mimo klęsk.",
+      "example": "Polska przegrywa wszystkie powstania ale walczy dalej = Syzyf wtaczający kamień."
+    },
+    {
+      "id": "indywidualizm",
+      "term": "indywidualizm",
+      "forms": [
+        "indywidualizm",
+        "indywidualizmu",
+        "indywidualista",
+        "jednostka"
+      ],
+      "definition": "Ja > my. Romantyk to samotny geniusz, wyobcowany wizjoner, bohater który rozumie więcej niż tłum.",
+      "example": "Neo jest 'The One' - wybrany, inny, samotny."
+    },
+    {
+      "id": "rytuał",
+      "term": "rytuał",
+      "forms": [
+        "rytuał",
+        "rytuału",
+        "rytuałem",
+        "obrzęd",
+        "obrzędu",
+        "ceremonia"
+      ],
+      "definition": "Uporządkowane działanie łączące świat profanum z sacrum. Dziady to rytuał par excellence - i każdy dobry koncert też.",
+      "example": "Grotowski inscenizuje Dziady jako prawdziwy rytuał - aktorzy i widzowie razem."
+    },
+    {
+      "id": "polska",
+      "term": "Polska",
+      "forms": [
+        "Polska",
+        "Polski",
+        "Polskę",
+        "polskość",
+        "polskiej",
+        "ojczyzna",
+        "ojczyzny"
+      ],
+      "definition": "Dla romantyków nie geografia a idea. Polska = wolność, cierpienie, nadzieja. Można ją nosić w sercu na emigracji.",
+      "example": "Solidarność 1980 - romantyczny sen o wolnej Polsce staje się rzeczywistością."
+    },
+    {
+      "id": "literatura",
+      "term": "literatura",
+      "forms": [
+        "literatura",
+        "literatury",
+        "literaturą",
+        "pisarz",
+        "poeta",
+        "twórczość"
+      ],
+      "definition": "Dla romantyków nie rozrywka - broń, proroctwo, walka o duszę narodu. Poeta to kapłan i rewolucjonista.",
+      "example": "Dostojewski pisze 'Zbrodnię i karę' - powieść jako eksperyment filozoficzny."
+    },
+    {
+      "id": "sztuka",
+      "term": "sztuka",
+      "forms": [
+        "sztuka",
+        "sztuki",
+        "sztuką",
+        "artysta",
+        "artysty",
+        "twórca"
+      ],
+      "definition": "Ekspresja duszy, nie dekoracja. Romantyczna sztuka musi wstrząsać, prowokować, zmieniać świat.",
+      "example": "Banksy niszczy własny obraz po licytacji - romantyczna anty-komercyjność w akcji."
+    },
+    {
+      "id": "smierc",
+      "term": "śmierć",
+      "forms": [
+        "śmierć",
+        "śmierci",
+        "umierać",
+        "umrzeć",
+        "zgon",
+        "koniec"
+      ],
+      "definition": "Nie koniec ale transformacja. Romantycy fascynowali się śmiercią - młodzi, piękni, tragiczni. Club 27 to romantyzm.",
+      "example": "Byron umiera w 34 lata walcząc za Grecję - perfekcyjna romantyczna śmierć."
+    },
+    {
+      "id": "outsider",
+      "term": "outsider",
+      "forms": [
+        "outsider",
+        "outsidera",
+        "wyrzutek",
+        "odmieniec",
+        "samotnik"
+      ],
+      "definition": "Ktoś między światami - nie pasuje nigdzie, rozumie więcej niż 'normalni'. Romantyczny ideał bohatera.",
+      "example": "Geralt: ani człowiek, ani potwór. Konrad: ani żywy, ani martwy. Ten sam archetyp."
+    },
+    {
+      "id": "folklor",
+      "term": "folklor",
+      "forms": [
+        "folklor",
+        "folkloru",
+        "folklorem",
+        "ludowy",
+        "ludowe",
+        "słowiański"
+      ],
+      "definition": "Wierzenia ludu - romanticy uważali je za głębsze niż 'uczona' kultura. Duchy, obrzędy, magia.",
+      "example": "Dziady to prawdziwy obrzęd. Strzygi i utopce z Wiedźmina też."
+    }
+  ],
+  "contexts": [
+    {
+      "id": "matrix",
+      "type": "film",
+      "title": "Matrix (1999)",
+      "data": {
+        "reżyser": "Wachowscy",
+        "związek": "Neo to współczesny Konrad - budzi się ze 'snu' społeczeństwa, buntuje się przeciw systemowi",
+        "motyw": "Czerwona pigułka = romantyczne 'przebudzenie' - wolisz wygodne kłamstwo czy bolesną prawdę?",
+        "cytat": "Free your mind"
+      },
+      "lexicon": [
+        "romantyzm",
+        "bunt",
+        "prometeizm",
+        "transformacja",
+        "wolnosc",
+        "pakt",
+        "indywidualizm",
+        "outsider"
+      ]
+    },
+    {
+      "id": "fight-club",
+      "type": "film",
+      "title": "Fight Club (1999)",
+      "data": {
+        "reżyser": "David Fincher",
+        "związek": "Tyler Durden = współczesny bohater byroniczny - charyzmatyczny buntownik niszczący system",
+        "motyw": "Rozdwojenie jaźni jak Gustaw→Konrad, destrukcja jako droga do wolności",
+        "cytat": "It's only after we've lost everything that we're free to do anything"
+      },
+      "lexicon": [
+        "romantyzm",
+        "bunt",
+        "prometeizm",
+        "wielka-improwizacja",
+        "transformacja",
+        "wolnosc",
+        "indywidualizm",
+        "outsider"
+      ]
+    },
+    {
+      "id": "nietzsche",
+      "type": "philosophy",
+      "title": "Friedrich Nietzsche",
+      "data": {
+        "pojęcie": "Übermensch (nadczłowiek)",
+        "związek": "Konrad w Wielkiej Improwizacji to proto-nadczłowiek - przekracza ludzkie ograniczenia",
+        "paralela": "'Bóg umarł' = romantyczne odrzucenie autorytetów, jednostka sama tworzy wartości",
+        "wpływ": "Mickiewicz pisał 50 lat przed Nietzschem - romantyzm zapowiadał modernizm"
+      },
+      "lexicon": [
+        "romantyzm",
+        "bunt",
+        "prometeizm",
+        "wielka-improwizacja",
+        "wolnosc",
+        "pakt",
+        "indywidualizm"
+      ]
+    },
+    {
+      "id": "camus",
+      "type": "philosophy",
+      "title": "Albert Camus - Absurd",
+      "data": {
+        "pojęcie": "Człowiek zbuntowany",
+        "związek": "Bunt Konrada przeciw Bogu = egzystencjalny bunt przeciw absurdowi istnienia",
+        "paralela": "Syzyf wtaczający kamień = Polska walcząca o wolność mimo klęsk",
+        "cytat": "Trzeba sobie wyobrazić Syzyfa szczęśliwego"
+      },
+      "lexicon": [
+        "bunt",
+        "cierpienie",
+        "wolnosc",
+        "absurd"
+      ]
+    },
+    {
+      "id": "radiohead",
+      "type": "music",
+      "title": "Radiohead - OK Computer",
+      "data": {
+        "album": "OK Computer (1997)",
+        "związek": "Paranoid Android = współczesny romantyk - wyobcowany, przeczulony, buntujący się",
+        "motyw": "Alienacja w świecie technologii jak alienacja romantyków w świecie racjonalizmu",
+        "utwór": "No Surprises - tęsknota za ucieczką od systemu"
+      },
+      "lexicon": [
+        "romantyzm",
+        "indywidualizm",
+        "literatura",
+        "sztuka"
+      ]
+    },
+    {
+      "id": "billie-eilish",
+      "type": "music",
+      "title": "Billie Eilish",
+      "data": {
+        "styl": "Dark pop, estetyka horroru",
+        "związek": "Bury a Friend = współczesne Dziady - rozmowa z ciemnością, duchy w głowie",
+        "motyw": "Depresja jako romantyczna 'choroba duszy', autentyczność przez cierpienie",
+        "gen-z": "Romantyzm dla pokolenia Z - emocje > logika, indywidualizm > konformizm"
+      },
+      "lexicon": [
+        "romantyzm",
+        "cierpienie",
+        "indywidualizm",
+        "literatura",
+        "sztuka",
+        "outsider"
+      ]
+    },
+    {
+      "id": "stranger-things",
+      "type": "film",
+      "title": "Stranger Things",
+      "data": {
+        "serial": "Netflix, 2016-",
+        "związek": "Upside Down = zaświaty z Dziadów - świat duchów przenikający rzeczywistość",
+        "motyw": "Eleven jak Guślarz - medium łączące światy, ma moc ale i trauma",
+        "paralela": "Miasteczko Hawkins = romantyczna 'mała ojczyzna' zagrożona przez zło"
+      },
+      "lexicon": [
+        "dusza",
+        "natura",
+        "zaświaty",
+        "guslarz",
+        "rytuał",
+        "smierc",
+        "folklor"
+      ]
+    },
+    {
+      "id": "dark-souls",
+      "type": "artwork",
+      "title": "Dark Souls (gra)",
+      "data": {
+        "gatunek": "Action RPG, FromSoftware",
+        "związek": "Estetyka gotyckiego horroru + motyw nieśmiertelności/cyklu śmierci i odrodzenia",
+        "motyw": "Chosen Undead = romantyczny bohater w upadłym świecie, walczy mimo beznadziei",
+        "filozofia": "Prepare to Die = romantyczne cierpienie jako droga do transcendencji"
+      },
+      "lexicon": [
+        "dusza",
+        "cierpienie",
+        "zaświaty",
+        "transformacja",
+        "pakt",
+        "absurd",
+        "rytuał",
+        "sztuka",
+        "smierc"
+      ]
+    },
+    {
+      "id": "banksy",
+      "type": "artwork",
+      "title": "Banksy - Street Art",
+      "data": {
+        "medium": "Graffiti, instalacje",
+        "związek": "Anonimowy buntownik używający sztuki jako broni - jak romantycy używali poezji",
+        "motyw": "Sztuka w przestrzeni publicznej = romantyczna demokratyzacja kultury",
+        "paralela": "Flower Thrower = przemiana przemocy w piękno (Gustaw→Konrad)"
+      },
+      "lexicon": [
+        "bunt",
+        "transformacja",
+        "sztuka"
+      ]
+    },
+    {
+      "id": "jan-pawel",
+      "type": "history",
+      "title": "Jan Paweł II w Polsce 1979",
+      "data": {
+        "wydarzenie": "Pierwsza pielgrzymka, 2-10 czerwca 1979",
+        "związek": "Realizacja mesjanizmu - Polak jako duchowy przywódca świata",
+        "motyw": "'Niech zstąpi Duch Twój i odnowi oblicze ziemi' = romantyczne proroctwo spełnione",
+        "skutek": "10 milionów ludzi - początek końca komunizmu"
+      },
+      "lexicon": [
+        "mesjanizm",
+        "wolnosc",
+        "polska"
+      ]
+    },
+    {
+      "id": "solidarnosc",
+      "type": "history",
+      "title": "Solidarność 1980",
+      "data": {
+        "wydarzenie": "Strajki w Stoczni Gdańskiej",
+        "związek": "Robotnicy jako nowi 'filomaci' - tajne struktury oporu",
+        "motyw": "Romantyczny bunt 'ludu' przeciw tyranii, poświęcenie jednostek dla narodu",
+        "cytat": "Żeby Polska była Polską"
+      },
+      "lexicon": [
+        "bunt",
+        "mesjanizm",
+        "wolnosc",
+        "absurd",
+        "polska"
+      ]
+    },
+    {
+      "id": "wilno",
+      "type": "place",
+      "title": "Wilno (Vilnius)",
+      "data": {
+        "dziś": "Stolica Litwy, UNESCO",
+        "wtedy": "Polska Ateny Północy, centrum kultury",
+        "motyw": "Utracona ojczyzna - Polacy z Wilna nadal mają 'kresową' tożsamość",
+        "pop": "W Wiedźminie Sapkowskiego - Nilfgaard podbija jak Rosja zabory"
+      },
+      "lexicon": [
+        "natura",
+        "polska",
+        "folklor"
+      ]
+    },
+    {
+      "id": "chernobyl",
+      "type": "place",
+      "title": "Czarnobyl - Strefa Wykluczenia",
+      "data": {
+        "wydarzenie": "Katastrofa 1986",
+        "związek": "Współczesny gotycki pejzaż - opuszczone miasto, natura odzyskująca przestrzeń",
+        "motyw": "Cmentarzysko cywilizacji jak cmentarz w Dziadach II - miejsce gdzie czas stanął",
+        "pop": "Serial HBO Chernobyl, gra S.T.A.L.K.E.R."
+      },
+      "lexicon": [
+        "natura",
+        "zaświaty",
+        "smierc"
+      ]
+    },
+    {
+      "id": "goethe",
+      "type": "literature",
+      "title": "Goethe - Faust",
+      "data": {
+        "dzieło": "Faust (1808/1832)",
+        "związek": "Faust = intelektualista sprzedający duszę za wiedzę, Konrad = poeta żądający władzy nad duszami",
+        "motyw": "Pakt z diabłem/Bogiem - romantyczna hybris, przekraczanie granic",
+        "różnica": "Faust szuka wiedzy, Konrad szuka UCZUCIA - to polska specyfika"
+      },
+      "lexicon": [
+        "wielka-improwizacja",
+        "pakt",
+        "literatura"
+      ]
+    },
+    {
+      "id": "dostojewski",
+      "type": "literature",
+      "title": "Dostojewski - Zbrodnia i kara",
+      "data": {
+        "dzieło": "Zbrodnia i kara (1866)",
+        "związek": "Raskolnikow wierzy że jest 'ponad' zwykłą moralnością - jak Konrad ponad ludzkim prawem",
+        "motyw": "Nadczłowiek popełnia zbrodnię → cierpienie → odkupienie (jak transformacja Gustaw→Konrad)",
+        "różnica": "Dostojewski krytykuje romantyczny indywidualizm, Mickiewicz go celebruje"
+      },
+      "lexicon": [
+        "prometeizm",
+        "cierpienie",
+        "wielka-improwizacja",
+        "transformacja",
+        "pakt",
+        "indywidualizm",
+        "literatura",
+        "smierc"
+      ]
+    },
+    {
+      "id": "ai-consciousness",
+      "type": "science",
+      "title": "AI i świadomość",
+      "data": {
+        "pytanie": "Czy maszyna może mieć duszę?",
+        "związek": "Dziady pytają: co jest po śmierci? AI pyta: co jest PRZED życiem?",
+        "motyw": "Guślarz jako 'interfejs' między światami = prompt engineer między człowiekiem a AI",
+        "twist": "Może duchy w Dziadach to symulacje wspomnień - jak trenowanie modelu na danych zmarłych?"
+      },
+      "lexicon": [
+        "dusza",
+        "zaświaty",
+        "guslarz"
+      ]
+    },
+    {
+      "id": "psychologia-traumy",
+      "type": "science",
+      "title": "PTSD i trauma zbiorowa",
+      "data": {
+        "pojęcie": "Post-traumatic stress, trauma międzypokoleniowa",
+        "związek": "Duchy w Dziadach = przepracowywanie traumy - muszą opowiedzieć swoją historię, żeby odejść",
+        "motyw": "Polska trauma zaborów dziedziczona przez pokolenia - mesjanizm jako mechanizm obronny",
+        "terapia": "Obrzęd Dziadów = grupowa sesja terapeutyczna, Guślarz = terapeuta"
+      },
+      "lexicon": [
+        "mesjanizm",
+        "dusza",
+        "cierpienie",
+        "guslarz",
+        "absurd",
+        "polska",
+        "smierc"
+      ]
+    },
+    {
+      "id": "teatr-grotowski",
+      "type": "theater",
+      "title": "Jerzy Grotowski",
+      "data": {
+        "metoda": "Teatr ubogi, aktor święty",
+        "związek": "Grotowski inscenizował Dziady - rytuał, trans, zniesienie granicy scena/widownia",
+        "motyw": "Teatr jako obrzęd (jak oryginalne Dziady) nie rozrywka",
+        "wpływ": "Inspiracja dla performance art na całym świecie"
+      },
+      "lexicon": [
+        "dusza",
+        "zaświaty",
+        "guslarz",
+        "rytuał",
+        "sztuka",
+        "folklor"
+      ]
+    },
+    {
+      "id": "teatr-warlikowski",
+      "type": "theater",
+      "title": "Warlikowski - (A)pollonia",
+      "data": {
+        "spektakl": "(A)pollonia, Nowy Teatr 2009",
+        "związek": "Dekonstrukcja polskiego mesjanizmu - czy ofiara naprawdę ma sens?",
+        "motyw": "Współczesne Dziady muszą pytać: czy warto umierać za ojczyznę w XXI wieku?",
+        "kontrowersja": "Prowokacja jako metoda - jak romantyczny bunt przeciw konwencji"
+      },
+      "lexicon": [
+        "mesjanizm",
+        "wielka-improwizacja",
+        "rytuał",
+        "polska",
+        "sztuka"
+      ]
+    },
+    {
+      "id": "byron",
+      "type": "biography",
+      "title": "Lord Byron - rock star romantyzmu",
+      "data": {
+        "życie": "Skandale, biseksualność, śmierć w Grecji (34 lata)",
+        "związek": "Pierwszy celebryta - sława, kontrowersje, przedwczesna śmierć = wzór dla Jima Morrisona, Kurta Cobaina",
+        "motyw": "'Mad, bad, and dangerous to know' - romantycy jako oryginalni bad boys",
+        "legacy": "Każdy zbuntowany artysta to trochę Byron"
+      },
+      "lexicon": [
+        "romantyzm",
+        "bunt",
+        "prometeizm",
+        "cierpienie",
+        "wielka-improwizacja",
+        "transformacja",
+        "wolnosc",
+        "indywidualizm",
+        "literatura",
+        "smierc",
+        "outsider"
+      ]
+    },
+    {
+      "id": "wiedzmin",
+      "type": "literature",
+      "title": "Wiedźmin - Sapkowski",
+      "data": {
+        "dzieło": "Saga o Wiedźminie (1993-2013)",
+        "związek": "Geralt = romantyczny bohater: outsider, moralnie szary, tragiczny, samotny geniusz walki",
+        "motyw": "Koniunkcja Sfer = przenikanie światów jak w obrzędzie Dziadów",
+        "paralela": "Nilfgaard podbijający Północ = Rosja rozbierająca Polskę - Sapkowski koduje historię",
+        "słowiańskość": "Strzyga, utopce, południce - ten sam folklor co Dziady, tylko w fantasy"
+      },
+      "lexicon": [
+        "outsider",
+        "folklor"
+      ]
+    }
+  ],
+  "contextOrbit": 5
+}
